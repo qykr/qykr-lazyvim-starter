@@ -1,0 +1,12 @@
+{
+  "diagnostics": {
+    "globals": [
+      "vim",
+	  "cmp",
+	  "lspconfig"
+    ],
+	"telemetry": {
+		"enable": false
+	}
+  }
+}
